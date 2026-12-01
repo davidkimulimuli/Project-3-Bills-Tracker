@@ -345,7 +345,6 @@ function clearCountryInfo() {
 }
 
 // V3 - jQuery AJAX replaces fetch()
-// V3 - The API returns max 100 countries at a time, so "offset" loads the next pages
 function loadCountries(offset = 0, names = []) {
 
     $.ajax({

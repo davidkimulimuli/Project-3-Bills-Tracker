@@ -69,7 +69,7 @@ Version 3 - (Project 3 NEW FEATURES)
 - **Project video presentation Project 1:** [https://teams.cloud.microsoft/l/meetingrecap?driveId=b%21dLmCPBbICUycnvt0bPP8WfEgzFrzr-JMsyZHUo1z1J8kje3tEViYSYr58DyrTGP6&driveItemId=015TMGDLQXQ3SZJLA2AFCKALVB4C5FWZSF&sitePath=https%3A%2F%2Flaureauas-my.sharepoint.com%2Fpersonal%2Fdam00022_laurea_fi%2FDocuments%2FTallenteet%2FWeb+Development+Frontend+Project+1-20261027_163249-Meeting+Recording.mp4&fileUrl=https%3A%2F%2Flaureauas-my.sharepoint.com%2Fpersonal%2Fdam00022_laurea_fi%2FDocuments%2FTallenteet%2FWeb+Development+Frontend+Project+1-20261027_163249-Meeting+Recording.mp4&iCalUid=040000008200E00074C5B7101A82E00800000000B2F8FD931C66DD0100000000000000001000000017BEB13122EC684390F85E8CBC8C3824&threadId=19%3Ameeting_NjI3MDkwNWYtMjdlMy00ZDNjLWIyZDktY2U1NWFhNWNhZDhi%40thread.v2&organizerId=e263a8a0-b8a8-4e6b-a6d8-f7ce67744c3d&tenantId=f0b9e9d7-8d66-4b16-9c1c-6b07c4796280&callId=62a54c3e-12eb-4d1a-ad0f-0691a84b4af5&threadType=meeting&meetingType=Scheduled&subType=RecapSharingLink_RecapCore&recapType=RecordingAndTranscript]
 - **Project video presentation Project 2:** [https://laureauas-my.sharepoint.com/:v:/r/personal/dam00022_laurea_fi/Documents/Tallenteet/Project%202a%20-%20Web%20Development%20Front%20end-20261117_211519-Meeting%20Recording.mp4?d=w6052b9321cdf4d54b9e32a5fb396a4cf&csf=1&web=1&e=Jz1m2K&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D]
 
-- **Project video presentation Project 3:** [https://laureauas-my.sharepoint.com/:v:/r/personal/dam00022_laurea_fi/Documents/Tallenteet/Project%202a%20-%20Web%20Development%20Front%20end-20261117_211519-Meeting%20Recording.mp4?d=w6052b9321cdf4d54b9e32a5fb396a4cf&csf=1&web=1&e=Jz1m2K&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D]
+- **Project video presentation Project 3:** [https://teams.cloud.microsoft/l/meetingrecap?driveId=b%21dLmCPBbICUycnvt0bPP8WfEgzFrzr-JMsyZHUo1z1J8kje3tEViYSYr58DyrTGP6&driveItemId=015TMGDLSUW64IPCFU6JHKM5IDAFVTODZY&sitePath=https%3A%2F%2Flaureauas-my.sharepoint.com%2F%3Av%3A%2Fg%2Fpersonal%2Fdam00022_laurea_fi%2FIQBUt7iHiLTyTqZ1AwFrNw84AXApDGB5UmYeaf7xhCzO8Dg&fileUrl=https%3A%2F%2Flaureauas-my.sharepoint.com%2Fpersonal%2Fdam00022_laurea_fi%2FDocuments%2FTallenteet%2FProject+3+Web+Development+Front+end-20261201_213656-Meeting+Recording.mp4%3Fweb%3D1&threadId=19%3Ameeting_MDY2MWQ1YzYtZGQ1Yi00MDAzLTgxZDYtYjdlNWRjMWU4NmU3%40thread.v2&organizerId=e263a8a0-b8a8-4e6b-a6d8-f7ce67744c3d&tenantId=f0b9e9d7-8d66-4b16-9c1c-6b07c4796280&callId=c82daf9f-3b5d-4264-aa62-d8840d5cc76a&threadType=Meeting&meetingType=Scheduled&subType=RecapSharingLink_RecapCore&recapType=RecordingAndTranscript]
 
 ## About the application
 
@@ -202,6 +202,12 @@ I give myself a grade of 10/10 as I have met the required deliverables for this 
 List all sources, tutorials, images and code examples used in your project.
 
 If you used ChatGPT, GitHub Copilot or another AI tool, mention it here and briefly explain how it supported your work.
+
+
+- [Bootstrap Documentation](https://getbootstrap.com/docs/5.3/getting-started/introduction/)
+- [jQuery API Documentation](https://api.jquery.com/)
+- [Axios Documentation](https://axios.rest/pages/getting-started/first-steps)
+- [Chart.js Documentation](https://www.chartjs.org/docs/latest/)
 
 - [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 - [REST Countries API](https://restcountries.com/api-keys)
