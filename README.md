@@ -14,6 +14,8 @@ In Version 2, the app also supports people who receive bills in different countr
 
 I chose EURO to simplify my explanation for this application. Other currencies such as USD, AUD etc. can be incorporated in this Bills tracker app however, the code might turn out to be complex for this assignment needs.In addition, I wanted to keep my UI simpler.
 
+Verion 3 i.e Project 3, improves the user interface and usability with external libraries, and adds charts, search and a delete confirmation.
+
 ### APIs used
 Version 2 of this application utilized two APIs. 
 
@@ -38,16 +40,36 @@ The main aim of these new features in version 2 was to make the Bills Tracker ap
 -For aesthetics, the UI was made appealing by including the coutry card and currency exchange card
 
 
+Version 3 - (Project 3 NEW FEATURES)
+-Responsive user interface built with Bootstrap
+-jQuery for event listeners, AJAX requests and DOM manipulation
+-Axios for the exchange rate requests
+-Chart.js pie charts of bills by country and by currency
+-A search field that filters bills by name, country or currency
+-A confirmation window before deleting a single bill
+
+
 ### Wireframe / sketch
 
 
 ![Wireframe](img/wireframe.png)
 
+### Wireframe / sketch for Project 3 (Enhanced wireframe from Project 1)
+![Wireframe](img/project3.png)
+
 ## Web links
 
-- **Published application:** [https://davidkimulimuli.github.io/Project-1---Bills-Tracker/]
-- **GitHub repository:** [https://github.com/davidkimulimuli/Project-1---Bills-Tracker]
-- **Project video presentation:** [https://laureauas-my.sharepoint.com/:v:/r/personal/dam00022_laurea_fi/Documents/Tallenteet/Project%202a%20-%20Web%20Development%20Front%20end-20261117_211519-Meeting%20Recording.mp4?d=w6052b9321cdf4d54b9e32a5fb396a4cf&csf=1&web=1&e=Jz1m2K&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D]
+- **Published application Project 2:** [https://davidkimulimuli.github.io/Project-1---Bills-Tracker/]
+
+- **Published application Project 3:** [https://davidkimulimuli.github.io/Project-1---Bills-Tracker/]
+- **GitHub repository Project 2:** [https://github.com/davidkimulimuli/Project-1---Bills-Tracker]
+
+- **GitHub repository Project 3:** [https://github.com/davidkimulimuli/Project-1---Bills-Tracker]
+
+- **Project video presentation Project 1:** [https://teams.cloud.microsoft/l/meetingrecap?driveId=b%21dLmCPBbICUycnvt0bPP8WfEgzFrzr-JMsyZHUo1z1J8kje3tEViYSYr58DyrTGP6&driveItemId=015TMGDLQXQ3SZJLA2AFCKALVB4C5FWZSF&sitePath=https%3A%2F%2Flaureauas-my.sharepoint.com%2Fpersonal%2Fdam00022_laurea_fi%2FDocuments%2FTallenteet%2FWeb+Development+Frontend+Project+1-20261027_163249-Meeting+Recording.mp4&fileUrl=https%3A%2F%2Flaureauas-my.sharepoint.com%2Fpersonal%2Fdam00022_laurea_fi%2FDocuments%2FTallenteet%2FWeb+Development+Frontend+Project+1-20261027_163249-Meeting+Recording.mp4&iCalUid=040000008200E00074C5B7101A82E00800000000B2F8FD931C66DD0100000000000000001000000017BEB13122EC684390F85E8CBC8C3824&threadId=19%3Ameeting_NjI3MDkwNWYtMjdlMy00ZDNjLWIyZDktY2U1NWFhNWNhZDhi%40thread.v2&organizerId=e263a8a0-b8a8-4e6b-a6d8-f7ce67744c3d&tenantId=f0b9e9d7-8d66-4b16-9c1c-6b07c4796280&callId=62a54c3e-12eb-4d1a-ad0f-0691a84b4af5&threadType=meeting&meetingType=Scheduled&subType=RecapSharingLink_RecapCore&recapType=RecordingAndTranscript]
+- **Project video presentation Project 2:** [https://laureauas-my.sharepoint.com/:v:/r/personal/dam00022_laurea_fi/Documents/Tallenteet/Project%202a%20-%20Web%20Development%20Front%20end-20261117_211519-Meeting%20Recording.mp4?d=w6052b9321cdf4d54b9e32a5fb396a4cf&csf=1&web=1&e=Jz1m2K&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D]
+
+- **Project video presentation Project 3:** [https://laureauas-my.sharepoint.com/:v:/r/personal/dam00022_laurea_fi/Documents/Tallenteet/Project%202a%20-%20Web%20Development%20Front%20end-20261117_211519-Meeting%20Recording.mp4?d=w6052b9321cdf4d54b9e32a5fb396a4cf&csf=1&web=1&e=Jz1m2K&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D]
 
 ## About the application
 
@@ -56,6 +78,17 @@ The main aim of these new features in version 2 was to make the Bills Tracker ap
 ## What changed in version 2 and why?
 
 Version 1 only handled a bill's name and amount in one specific currency. This made it impossible to add up bills from different countries correctly, because 100 in one currency is not worth the same as 100 in another. Version 2 solves this by connecting two free APIs and saving more information about each bill.
+
+
+
+## What changed in version 3 and why?
+1. Bootstrap: the app is mainly forms and tables, and Bootstrap provides consistent, responsive styles for them.
+2. jQuery: the grading criteria require it for event listeners, AJAX and DOM scripting.
+3. Axios: an external library that handles the exchange rate requests.
+4. Chart.js: the charts show how the bills are divided more clearly than the table alone.
+5. Search: makes a bill easier to find when the list grows.
+6. Delete confirmation: reduces the risk of deleting a bill by accident.
+7. Fixes: all pages of the country list are now loaded (not only the first 100)
 
 ## Technologies
 
@@ -68,6 +101,14 @@ I also added two APIs that I call from JavaScript with the Fetch API:
 
 1. REST Countries API for the list of countries, and for each country's capital, flag and currency
 2. Frankfurter API for the exchange rate from the country's currency to euros
+
+Version 3 Technologies added
+
+- Bootstrap was used for the Layout, form, table, cards, alert and modal
+- jQuery was used for the Event listeners, AJAX (countries) and DOM manipulation
+- Axios was used for the Exchange rate requests to the Frankfurter API
+- Chart.js was used to enable display of Pie charts by country and currency
+- The libraries are loaded from CDNs. In Version 3, jQuery AJAX and Axios replace the Fetch API.
 
 ## How to use the application
 
@@ -88,6 +129,11 @@ I also added two APIs that I call from JavaScript with the Fetch API:
 
 An internet connection is needed to load the countries and the exchange rates.
 
+## How to use the application VERSION 3 NEW FEATURES
+1. Add bills as described above. The pie charts appear below the total
+2. Type in the search field to filter by bill name, country or currency. This feature is useful when the number of bills grows
+3. Click Delete, then confirm or cancel in the window that opens. This feature was added as one of heuristics for accessibility whose aim is to prevent a user from deleting a bill by mistake so an added confirmation for deleting the bill prevents deleting a bill by mistake.
+
 
 ## Running the application locally
 
@@ -99,7 +145,7 @@ An internet connection is needed to load the countries and the exchange rates.
 
 
 
-![Screenshot of the application](img/screenshot.png)
+![Screenshot of the application](img/project3-screenshot.png)
 
 ## Known issues / limitations
 
@@ -113,6 +159,12 @@ An internet connection is needed to load the countries and the exchange rates.
 2. Only the first 100 countries from the REST Countries API are loaded into the dropdown, and when a country has more than one currency, the app uses the first one.
 3. The exchange rate is saved when the bill is added, so it does not update later when the rate changes.
 4. The REST Countries API key is stored in the front-end JavaScript, which is not secure for a public project. A backend or a proxy should be used to hide it in a real application.
+
+## VERSION 3 KNOWN ISSUES / LIMITATIONS
+1. Editing bills and due date reminders are still missing.
+2. "Clear all" does not ask for confirmation.
+3. The app still depends on external APIs and CDNs.
+4. The REST Countries API key is still visible in the front-end code.
 
 
 
@@ -135,6 +187,15 @@ I also learned that it is not enough to simply copy and paste API keys from the 
 
 My self-assessed project grade is 10/10 as I have fulfiled all the required deliverables for project 2a
 
+## Self assessment and learning reflection VERSION 3
+This project reminded me again the importance of knowing the file system pecifically the relative path and absolute path. At first, the select a country was not displaying select countries. This nearly stalled my work. After consulting Copilot, it turned out that I should have seperate folders for script.js and style.css. The other two problems that were unlocked by this file system that the pie charts were not displaying the color schemes for paid as green and unpaid as red were not showing. They started functioning as they should because my VS code file for css was "styles" but in the index.html it was "style". These were simple fixes but one can overlook them especially when doing a complex project.
+
+I had to read the Bootstrap documentation to better upgrade my application's User Interface. I have met Bootstrap before in my first year Web Development Course so navigating around Bootstrap was not problematic.
+
+I had to understand the workflow first before adding all the new features to my existing code. Some additions led to my existing code breaking but I was able to utilize Copilot for debugging and understanding why the code was breaking.
+
+I give myself a grade of 10/10 as I have met the required deliverables for this assignment.
+
 
 ## Sources and acknowledgements
 
@@ -149,11 +210,18 @@ If you used ChatGPT, GitHub Copilot or another AI tool, mention it here and brie
 - [Bro Code JavaScript Full Course for free](https://www.youtube.com/watch?v=lfmg-EJ8gm4)
 - [How to create wireframes in Lucidcharts (step by step)](https://www.youtube.com/watch?v=jTDGdpcbXGs)
 - [Bills Tracker wireframe Image](https://lucid.app/lucidchart/0d0b7617-407a-4f81-8400-82b12f14181f/edit?viewport_loc=-2510%2C-1112%2C3699%2C1958%2C0_0&invitationId=inv_7990035d-7c1d-4b92-bc8a-7cd88aba02f4)
+
+- [Bills Tracker wireframe Image VERSION 3](https://lucid.app/lucidchart/0d0b7617-407a-4f81-8400-82b12f14181f/edit?invitationId=inv_7990035d-7c1d-4b92-bc8a-7cd88aba02f4&page=0_0#)
+
 - AI tool used: Copilot
   - How the tool was used: Copilot helped me understand why my external JavaScript file wasn’t interacting with my HTML when the <script src="js/script.js"> tag was placed in the <head>. It explained that scripts load before the DOM unless defer is used and recommended placing the script at the end of the <body> for proper functionality. Copilot also supported me in fixing validation issues and clarifying how DOM manipulation updates the table as well as helping me understand how my JavaScript functions connect with the HTML.
 
   Version 2 AI use disclosure
   I used Copilot to understand the code. Some of the code presented here is complex. I got to understand the code better by using explanations provided by AI. Sometimes I got stuck with errors in the console and I tapped into AI for explanations on why I got stuck and the reasoning behind. Since I was adding new features in my existing code, I also used AI for the work flow i.e. where some of the new features appeared as it was not obvious.
+
+  Version 3 AI use disclosure
+  Like I mentioned in my self-assessement section, adding new features into an existing application is not strait forward. I had to first know where exactly in my existing code these new additions would go. I used Copilot to know the structure but it was not all that good. I also used Gemini and Claude. All the three had different recommendations in various tasks of this project. I had to personally open and test to ascertain whether it was the correct output I intended. The bulk of work went into the code relating specifically to adding Bootstrap, JQuery, Chart.js, Search function, Delete confirmation and other areas where the code was breaking. I am not reproducing code generated by AI agents here rather, the work submitted includes reading documentation of the provided sources independetly, attempting on my own and then asking Copilot for explanations where I felt stuck.Use of AI cemented my understanding on how different libraries work.
+
 
 ## License
 
